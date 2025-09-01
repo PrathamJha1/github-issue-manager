@@ -1,0 +1,7 @@
+# Rust build files
+/target
+**/*.rs.bk
+
+# Token/config
+config.toml
+*.env

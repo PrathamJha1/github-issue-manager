@@ -1,0 +1,33 @@
+[package]
+name = "ghm"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# CLI parsing
+clap = { version = "4", features = ["derive"] }
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# HTTP requests
+reqwest = { version = "0.11", features = ["json", "gzip", "stream", "cookies", "rustls-tls"] }
+
+# JSON serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Error handling
+anyhow = "1"
+thiserror = "1"
+
+# Web server (API)
+axum = "0.7"
+
+# Config file parsing
+toml = "0.8"
+dirs = "5"
+
+# Pretty output for CLI
+tabled = "0.15"
+colored = "2"
